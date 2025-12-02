@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Fancify My Text</title>
+</head>
+<body>
+  <h1>Fancify My Text</h1>
+
+  <!-- Text area -->
+  <fieldset>
+    <legend>Text</legend>
+    <textarea id="text-input" rows="4" cols="30"></textarea>
+  </fieldset>
+
+  <!-- Controls 2nd fieldset -->
+  <fieldset>
+    <legend>Fancify</legend>
+
+    <!-- Bigger Button -->
+    <button type="button" onclick="makeTextBigger()">Bigger!</button>
+    <br><br>
+
+    <!-- Radio Buttons -->
+    <label>
+      <input
+        type="radio"
+        name="style"
+        id="fancy-radio"
+        onchange="updateStyle()"
+      />
+      FancyShmancy
+    </label>
+    <br>
+    <label>
+      <input
+        type="radio"
+        name="style"
+        id="boring-radio"
+        onchange="updateStyle()"
+      />
+      BoringBetty
+    </label>
+    <br><br>
+
+    <!-- -Moo button -->
+    <button type="button" onclick="mooify()">Moo</button>
+  </fieldset>
+
+  <!-- Link to the JS file -->
+  <script src="fancifymytext.js"></script>
+</body>
+</html>
